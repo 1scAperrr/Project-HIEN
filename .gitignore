@@ -1,0 +1,13 @@
+/dist/
+/build/
+*.blend
+*.blend[0-9]*
+*.sqlite*
+*.wav
+*.mp3
+*.vmd
+*.pmx
+*.zip
+__pycache__/
+.DS_Store
+Thumbs.db
